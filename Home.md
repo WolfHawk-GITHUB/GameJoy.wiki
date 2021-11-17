@@ -1,4 +1,8 @@
-## *游戏服务器开发*
+## *游戏技术共享文档*
+
+* [技术共享链接](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Technology-Share-Link)
+
+## 游戏服务器开发*
 
 ## *游戏服务器读书笔记*
 
