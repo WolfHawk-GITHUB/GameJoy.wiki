@@ -15,6 +15,7 @@
 
 ## *服务器调优系列*
 * [线上事故原因及疑难杂症](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Online-accident-causes)
+* [Java调优理论](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Java-Optimize-Theory)
 
 ## *技术读书笔记*
 
