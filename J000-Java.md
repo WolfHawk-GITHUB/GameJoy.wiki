@@ -84,11 +84,11 @@
 
   我们想象的QPS、RT关系如下
 
-  ![image-20220928164932158](C:\Users\USER\AppData\Roaming\Typora\typora-user-images\image-20220928164932158.png)
+  ![java-j000-001.png](https://github.com/WolfHawk-GITHUB/GameJoy/blob/main/java-j000-001.png)
 
   实际的QPS、RT关系如下
 
-  ![image-20220928165044437](C:\Users\USER\AppData\Roaming\Typora\typora-user-images\image-20220928165044437.png)
+  ![java-j000-002.png](https://github.com/WolfHawk-GITHUB/GameJoy/blob/main/java-j000-002.png)
 
   * 最佳线程数量
      刚好消耗完服务器的瓶颈资源的临界线程数，公式如下 最佳线程数量=（（线程等待时间+线程cpu时间）/线程cpu时间）* cpu数量。
