@@ -4,6 +4,7 @@
 * [游戏异或加解密](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G001-Game)
 * [或与运算和安全整数(数的影子)](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G002-Game)
 * [预分配法生成唯一ID](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G003-Game)
+* [游戏部署相关的标准](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G004-Game)
 
 ## *Java*
 
