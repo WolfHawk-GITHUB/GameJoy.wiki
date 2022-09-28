@@ -1,27 +1,35 @@
-## *技术共享文档*
+## *Game*
 
-* [技术共享链接](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Technology-Share-Link)
-* [Markdown教程](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Markdown-Course)
+* [游戏合服新方案](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G000-Game)
+* [游戏异或加解密](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G001-Game)
+* [或与运算和安全整数(数的影子)](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G002-Game)
+* [预分配法生成唯一ID](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G003-Game)
 
-## *开发实践总结*
+## *Java*
 
-* [预分配法生成唯一ID](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Unique-ID)
-* [表结构对比版本](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Table-Structure-Compare)
-* [或与运算和安全整数(数的影子)](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/XOR-Safe-Integer)
+* 
 
-## *游戏上线标准*
+## *Mysql*
 
-* [服务器部署相关的标准](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Server-deployment-standard)
+* [Mysql知识总结](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/M000-Mysql)
+* [检测数据库迁移准确性](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/M001-Mysql)
+* [如何查看表中的二进制流](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/M002-Mysql)
+* [表结构对比版本](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/M003-Mysql)
 
-## *服务器调优系列*
-* [线上事故原因及疑难杂症](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Online-accident-causes)
-* [Java调优理论](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Java-Optimize-Theory)
+## *Net*
 
-## *技术读书笔记*
+* [网络通信1：字节流的封装](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N000-Net)
+* [网络通信2：TCP通信实现](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N001-Net)
+* [网络通信3：HTTP实现文本传输](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N002-Net)
+* [网络通信4：HTTP实现二进制传输](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N003-Net)
+* [网络通信5：HTTP下载器](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N004-Net)
+* [网络通信6：工具生成网络消息](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/N005-Net)
 
-* [技术积累杂记](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Technique-Accumulate-Record)
+## *Read*
 
-## *开发前沿技术*
+* [技术积累杂记](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/R000-Read)
 
-* [Netty架构剖析](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/Netty-Framework-Dissect)
+## *Share*
+
+* [Markdown教程](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/S000-Share)
 
