@@ -8,7 +8,7 @@
 
 ## *Java*
 
-* 
+* [Java性能指标](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/J000-Java)
 
 ## *Mysql*
 
@@ -33,4 +33,8 @@
 ## *Share*
 
 * [Markdown教程](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/S000-Share)
+
+## *Think*
+
+* 
 
