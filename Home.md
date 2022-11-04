@@ -1,3 +1,7 @@
+## *Future*
+
+* [分布式消息队列MQ](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/F000-Future)
+
 ## *Game*
 
 * [游戏合服新方案](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G000-Game)
@@ -5,10 +9,12 @@
 * [或与运算和安全整数(数的影子)](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G002-Game)
 * [预分配法生成唯一ID](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G003-Game)
 * [游戏部署相关的标准](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G004-Game)
+* [游戏服务器的常用架构](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/G005-Game)
 
 ## *Java*
 
 * [Java性能指标](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/J000-Java)
+* [Java线程池](https://github.com/WolfHawk-GITHUB/GameJoy/wiki/J001-Java)
 
 ## *Mysql*
 
